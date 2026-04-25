@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SkillForge | Master Skills, Forge Your Future - Redefining Education</title>
+  <!-- Google Fonts: Playfair Display (serif) + Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1a1a2e;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .serif-text, .testimonial-text, .hero h1, .section-title, blockquote {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* RED & WHITE THEME */
+    :root {
+      --red-primary: #c41e3a;
+      --red-dark: #a01830;
+      --red-light: #ffebef;
+      --red-soft: #fff5f7;
+      --white: #ffffff;
+      --gray-light: #faf8f9;
+    }
+
+    /* HEADER */
+    .site-header {
+      background: var(--white);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 3px solid var(--red-primary);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      height: 44px;
+      width: auto;
+    }
+
+    .logo-text {
+      font-size: 1.9rem;
+      font-weight: 800;
+      font-family: 'Playfair Display', serif;
+      letter-spacing: -0.5px;
+    }
+
+    .red-accent, .red-text {
+      color: var(--red-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2d2f36;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--red-primary);
+      border-bottom: 2px solid var(--red-primary);
+      padding-bottom: 4px;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .hamburger span {
+      width: 28px;
+      height: 3px;
+      background: var(--red-primary);
+      border-radius: 3px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.25s;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--red-primary);
+      color: white;
+      box-shadow: 0 8px 20px rgba(196,30,58,0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--red-dark);
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--red-primary);
+      color: var(--red-primary);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--red-primary);
+      color: white;
+    }
+
+    /* HERO SECTION with stunning background image */
+    .hero {
+      background: linear-gradient(135deg, rgba(196,30,58,0.05) 0%, rgba(255,255,255,0.92) 100%), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&h=800&fit=crop') center/cover no-repeat;
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-content h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    .red-gradient {
+      background: linear-gradient(120deg, var(--red-primary), #e65c4f);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: #3a3a4a;
+      margin-bottom: 2rem;
+      max-width: 550px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      border-radius: 32px;
+      max-width: 500px;
+      box-shadow: 0 25px 40px rgba(0,0,0,0.1);
+    }
+
+    /* Section common */
+    section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header h2 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+      color: #5a5a6e;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 28px;
+      padding: 40px 28px;
+      text-align: center;
+      transition: 0.3s;
+      border: 1px solid #ffe0e5;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--red-primary);
+      box-shadow: 0 20px 35px rgba(196,30,58,0.1);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      color: var(--red-primary);
+      margin-bottom: 20px;
+    }
+
+    /* Split Sections with BG Images */
+    .split-section {
+      background: var(--red-soft);
+      border-radius: 48px;
+      margin: 40px 0;
+      overflow: hidden;
+    }
+
+    .split-flex {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .split-text {
+      flex: 1;
+      padding: 60px 48px;
+    }
+
+    .split-text h3 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .split-image {
+      flex: 1;
+      min-height: 420px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Stats Banner */
+    .stats-row {
+      background: linear-gradient(135deg, var(--red-primary), var(--red-dark));
+      color: white;
+      border-radius: 60px;
+      margin: 40px 0;
+      padding: 60px 40px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 800;
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Programs Grid with Images */
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+    }
+
+    .program-card {
+      border-radius: 32px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .program-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px rgba(196,30,58,0.12);
+    }
+
+    .program-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .program-info {
+      padding: 24px;
+    }
+
+    .badge-red {
+      background: var(--red-light);
+      color: var(--red-primary);
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    /* Testimonial */
+    .testimonial {
+      background: linear-gradient(145deg, #fff5f7, #ffffff);
+      border-radius: 48px;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .testimonial p {
+      font-size: 1.6rem;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+
+    /* Latest News / Blog Section */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+      transition: 0.3s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .news-content {
+      padding: 24px;
+    }
+
+    .news-date {
+      color: var(--red-primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    /* Partners Section */
+    .partners-grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .partner-logo {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #999;
+      transition: 0.2s;
+    }
+
+    .partner-logo:hover {
+      color: var(--red-primary);
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, #2c0f0f, #4a1515);
+      color: white;
+      text-align: center;
+      border-radius: 48px;
+      margin: 40px 0;
+      padding: 70px 40px;
+    }
+
+    .cta-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f0f1a;
+      color: #eaeef2;
+      padding: 60px 0 30px;
+      margin-top: 40px;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #ddd;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--red-primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 2rem;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        z-index: 999;
+      }
+      .nav-links.nav-open {
+        display: flex;
+      }
+      .hamburger {
+        display: flex;
+      }
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .split-text {
+        padding: 40px 28px;
+      }
+      .split-text h3 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <div class="logo-area">
+      <img src="https://placehold.co/50x50/c41e3a/white?text=⚡" alt="SkillForge" class="logo-icon">
+      <span class="logo-text">Skill<span class="red-accent">Forge</span></span>
+    </div>
+    <nav class="main-nav">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Future</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- SECTION 1: HERO with background image -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Shape Tomorrow With <span class="red-gradient">Real Skills</span></h1>
+        <p>Skill-based education is the engine of future economies. Join SkillForge and master hands‑on competencies that industry leaders demand.</p>
+        <div>
+          <a href="#" class="btn btn-primary"><i class="fas fa-rocket"></i> Explore Careers</a>
+          <a href="#" class="btn btn-outline"><i class="fas fa-comment"></i> Get Started</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=450&fit=crop" alt="Students learning">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: FEATURES (3 cards) -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2>Why skill‑first <span class="red-text">wins</span></h2>
+        <p>Practical expertise, future-ready mindset, and real opportunities</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card"><div class="feature-icon"><i class="fas fa-laptop-code"></i></div><h3>Project-based mastery</h3><p>Build portfolio projects that prove your ability, not just theory.</p></div>
+        <div class="feature-card"><div class="feature-icon"><i class="fas fa-chalkboard-user"></i></div><h3>Mentorship from experts</h3><p>Learn from industry practitioners with real-world case studies.</p></div>
+        <div class="feature-card"><div class="feature-icon"><i class="fas fa-briefcase"></i></div><h3>Career accelerator</h3><p>Direct hiring pathways, internships, and skill validation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: SPLIT WITH BG IMAGE (AI powered) -->
+  <div class="container">
+    <div class="split-section">
+      <div class="split-flex">
+        <div class="split-text">
+          <h3><span class="red-text">AI-Powered</span> Learning Paths</h3>
+          <p>Our adaptive engine customizes your curriculum based on real-time performance. You'll learn faster, retain more, and stay ahead of industry curves. Join 10k+ learners already accelerating careers.</p>
+          <a href="#" class="btn btn-primary" style="margin-top: 20px; display: inline-block;">Discover AI Mentor →</a>
+        </div>
+        <div class="split-image" style="background-image: url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=700&h=500&fit=crop');"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4: PROGRAMS / COURSES with images -->
+  <section>
+    <div class="container">
+      <div class="section-header"><h2>High‑impact <span class="red-text">programs</span></h2><p>Launch your career with our most in‑demand tracks</p></div>
+      <div class="programs-grid">
+        <div class="program-card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=240&fit=crop" alt="coding"><div class="program-info"><span class="badge-red">Full Stack</span><h3 style="margin: 12px 0;">MERN & Cloud</h3><p>Become job-ready in 6 months with real projects.</p></div></div>
+        <div class="program-card"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=240&fit=crop" alt="data"><div class="program-info"><span class="badge-red">AI & Data</span><h3 style="margin: 12px 0;">Data Science Bootcamp</h3><p>Python, ML, Tableau – industry capstone.</p></div></div>
+        <div class="program-card"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=240&fit=crop" alt="cyber"><div class="program-info"><span class="badge-red">Security</span><h3 style="margin: 12px 0;">Cybersecurity Analyst</h3><p>Hands-on defense & ethical hacking labs.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: STATS BANNER -->
+  <div class="container">
+    <div class="stats-row">
+      <div class="stats-grid">
+        <div><div class="stat-number">94%</div><p>Job placement rate</p></div>
+        <div><div class="stat-number">150+</div><p>Hiring partners</p></div>
+        <div><div class="stat-number">12k+</div><p>Active learners</p></div>
+        <div><div class="stat-number">4.9</div><p>⭐ mentor rating</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 6: SPLIT WITH IMAGE (Career success) -->
+  <div class="container">
+    <div class="split-section">
+      <div class="split-flex" style="flex-direction: row-reverse;">
+        <div class="split-text">
+          <h3>Launch your <span class="red-text">Dream Career</span> in Tech</h3>
+          <p>Our career services team provides 1:1 coaching, resume reviews, and exclusive hiring days with top companies like Google, Microsoft, and startups. Your success is our mission.</p>
+          <ul style="margin-top: 20px; list-style: none;"><li><i class="fas fa-check-circle red-text"></i> 1:1 Mentorship</li><li><i class="fas fa-check-circle red-text"></i> Interview preparation</li><li><i class="fas fa-check-circle red-text"></i> Lifetime network access</li></ul>
+        </div>
+        <div class="split-image" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&h=500&fit=crop');"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 7: TESTIMONIAL with serif font -->
+  <div class="container">
+    <div class="testimonial">
+      <i class="fas fa-quote-left" style="font-size: 3rem; color: var(--red-primary); opacity: 0.5;"></i>
+      <p>“SkillForge didn't just teach me code — they gave me the confidence to lead. Within 4 months I landed my dream role as a frontend architect.”</p>
+      <h4 style="margin-top: 24px;">— Priya Mehta, Software Engineer</h4>
+    </div>
+  </div>
+
+  <!-- SECTION 8: LATEST NEWS / BLOG with images -->
+  <section>
+    <div class="container">
+      <div class="section-header"><h2>Latest <span class="red-text">Insights</span></h2><p>Stories, updates, and tips from the SkillForge community</p></div>
+      <div class="news-grid">
+        <div class="news-card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=220&fit=crop" alt="AI"><div class="news-content"><div class="news-date"><i class="far fa-calendar-alt"></i> April 15, 2025</div><h3>How AI is Transforming Skill Education</h3><p>Discover how adaptive learning platforms are personalizing education at scale.</p></div></div>
+        <div class="news-card"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=220&fit=crop" alt="career"><div class="news-content"><div class="news-date"><i class="far fa-calendar-alt"></i> April 10, 2025</div><h3>Top 10 In-Demand Tech Skills for 2026</h3><p>Stay ahead with our latest research on emerging job roles.</p></div></div>
+        <div class="news-card"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=220&fit=crop" alt="community"><div class="news-content"><div class="news-date"><i class="far fa-calendar-alt"></i> April 5, 2025</div><h3>Community Spotlight: From Learner to Leader</h3><p>Meet alumni who transformed their careers with SkillForge.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: PARTNERS / TRUSTED BY -->
+  <section style="padding: 40px 0;">
+    <div class="container">
+      <div class="section-header"><h2>Trusted by <span class="red-text">Industry Leaders</span></h2><p>Our graduates work at world-class companies</p></div>
+      <div class="partners-grid">
+        <div class="partner-logo">Google</div>
+        <div class="partner-logo">Microsoft</div>
+        <div class="partner-logo">Amazon</div>
+        <div class="partner-logo">Meta</div>
+        <div class="partner-logo">Netflix</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: COMMUNITY / EVENT BANNER with background -->
+  <div class="container">
+    <div style="background: var(--red-light); border-radius: 48px; padding: 60px 40px; text-align: center;">
+      <h2 style="font-size: 2.2rem;">Join the <span class="red-text">Global Community</span></h2>
+      <p style="max-width: 700px; margin: 20px auto;">Weekly hackathons, expert webinars, and collaborative challenges. 5000+ members building the future together.</p>
+      <a href="#" class="btn btn-primary">Join Discord →</a>
+      <div style="display: flex; justify-content: center; gap: 20px; margin-top: 40px; flex-wrap: wrap;">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=80&h=80&fit=crop" style="border-radius: 50%; width: 70px; height: 70px; object-fit: cover;">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=80&h=80&fit=crop" style="border-radius: 50%; width: 70px; height: 70px; object-fit: cover;">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&h=80&fit=crop" style="border-radius: 50%; width: 70px; height: 70px; object-fit: cover;">
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 11: CTA FINAL -->
+  <div class="container">
+    <div class="cta-section">
+      <h2>Ready to <span style="color: #ff9999;">Transform Your Future?</span></h2>
+      <p style="margin-bottom: 30px;">Join thousands of learners who have accelerated their careers with SkillForge.</p>
+      <a href="#" class="btn btn-primary" style="background: white; color: var(--red-primary);">Start Your Journey <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div class="footer-brand"><span class="logo-text">Skill<span class="red-accent">Forge</span></span><p>Empowering futures through skill mastery.</p></div>
+    <div class="footer-links"><a href="#">Home</a><a href="#">Careers</a><a href="#">Future</a><a href="#">Contact</a></div>
+    <div class="footer-copyright"><p>© 2025 SkillForge — Redefining skill education. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<script>
+  // Hamburger menu toggle
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+  if (hamburger) {
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('nav-open');
+    });
+  }
+  // Close menu when a link is clicked (mobile)
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('nav-open');
+    });
+  });
+</script>
+</body>
+</html>

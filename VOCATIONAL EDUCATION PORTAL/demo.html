@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillForge | Career paths & Demo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo"><i class="fas fa-code-branch"></i> <span>Skill<span class="logo-red">Forge</span></span></div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="demo.html" class="nav-link active">Careers</a></li>
+          <li><a href="future.html" class="nav-link">Future</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header" style="background: linear-gradient(120deg, #a00000, #d32f2f);">
+      <div class="container">
+        <h1>Careers & Skill <span class="white-highlight">Demo Tracks</span></h1>
+        <p>Hands-on modules, live projects, and career outcomes — explore real industry pathways</p>
+      </div>
+    </section>
+
+    <!-- career cards section -->
+    <section class="careers-section">
+      <div class="container">
+        <div class="careers-grid">
+          <div class="career-card">
+            <img src="assets/images/careers.jpg" alt="tech career" onerror="this.src='https://placehold.co/600x400/ffdddd/cc0000?text=Tech+Roadmap'">
+            <div class="career-info">
+              <h3>Full Stack Engineer</h3>
+              <p>Master MERN, SQL, DevOps. Build real-world SaaS apps with mentor reviews.</p>
+              <div class="badge">🔥 High demand</div>
+              <a href="contact.html" class="btn-small">Enroll demo →</a>
+            </div>
+          </div>
+          <div class="career-card">
+            <img src="assets/images/careers.jpg" alt="data science" onerror="this.src='https://placehold.co/600x400/ffdddd/cc0000?text=Data+Science'">
+            <div class="career-info">
+              <h3>AI & Data Analyst</h3>
+              <p>Python, Pandas, Tableau, LLM basics — industry capstone project.</p>
+              <div class="badge">📊 95% placement support</div>
+              <a href="contact.html" class="btn-small">View track →</a>
+            </div>
+          </div>
+          <div class="career-card">
+            <img src="assets/images/careers.jpg" alt="cybersecurity" onerror="this.src='https://placehold.co/600x400/ffdddd/cc0000?text=Cyber+Security'">
+            <div class="career-info">
+              <h3>Cybersecurity Specialist</h3>
+              <p>Network defense, ethical hacking, risk management — hands-on labs.</p>
+              <div class="badge">🛡️ Zero to expert</div>
+              <a href="contact.html" class="btn-small">Get syllabus →</a>
+            </div>
+          </div>
+          <div class="career-card">
+            <img src="assets/images/careers.jpg" alt="product management" onerror="this.src='https://placehold.co/600x400/ffdddd/cc0000?text=Product+Mgmt'">
+            <div class="career-info">
+              <h3>Product & Growth</h3>
+              <p>Agile, data-driven product strategy, UX research and go-to-market.</p>
+              <div class="badge">🚀 Leadership track</div>
+              <a href="contact.html" class="btn-small">Learn more →</a>
+            </div>
+          </div>
+        </div>
+        <!-- live demo alert (interactive) -->
+        <div class="demo-alert" id="demoAlert">
+          <i class="fas fa-flask"></i> Try live skill assessment: <strong>“AI readiness quiz”</strong> 
+          <button id="quizTriggerBtn" class="quiz-btn">Start quiz <i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div id="quizModal" class="quiz-modal" style="display: none;">
+          <div class="quiz-modal-content">
+            <span class="closeQuiz">&times;</span>
+            <h3>⚡ Quick skill check (Demo)</h3>
+            <p>Which area excites you most for career growth?</p>
+            <div class="quiz-options">
+              <button class="quiz-opt">AI & Machine Learning</button>
+              <button class="quiz-opt">Web & App Development</button>
+              <button class="quiz-opt">Cybersecurity</button>
+              <button class="quiz-opt">Product Management</button>
+            </div>
+            <div id="quizFeedback"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col"><div class="logo"><i class="fas fa-code-branch"></i> SkillForge</div><p>Practical skills, real impact.</p></div>
+      <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="future.html">Future insights</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© SkillForge — Red & White skill revolution</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

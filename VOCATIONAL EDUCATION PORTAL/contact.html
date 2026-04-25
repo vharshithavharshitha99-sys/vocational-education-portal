@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SkillForge | Red & White Skill Ecosystem — Connect & Innovate</title>
+  <!-- Google Fonts: Playfair Display (serif) + Inter (clean sans) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1e1e2a;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif-text, .hero h1, .section-title h2, .testimonial-text, .stat-number {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* RED & WHITE THEME */
+    :root {
+      --red-primary: #c41e3a;
+      --red-dark: #a01830;
+      --red-light: #fff0f2;
+      --white: #ffffff;
+      --gray-bg: #fef6f7;
+    }
+
+    /* HEADER */
+    .site-header {
+      background: var(--white);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 3px solid var(--red-primary);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: 800;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .logo i {
+      color: var(--red-primary);
+      margin-right: 6px;
+    }
+
+    .logo-red {
+      color: var(--red-primary);
+    }
+
+    .main-nav ul {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2d2f36;
+      transition: 0.2s;
+    }
+
+    .main-nav a:hover, .main-nav a.active {
+      color: var(--red-primary);
+      border-bottom: 2px solid var(--red-primary);
+      padding-bottom: 4px;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      font-size: 1.7rem;
+      cursor: pointer;
+      color: var(--red-primary);
+    }
+
+    /* Page Header Hero with BG image */
+    .page-header {
+      padding: 100px 0;
+      text-align: center;
+      color: white;
+      background-size: cover;
+      background-blend-mode: overlay;
+    }
+
+    .page-header h1 {
+      font-size: 3.6rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .white-highlight {
+      background: rgba(255,255,240,0.2);
+      padding: 0 12px;
+      border-radius: 40px;
+      display: inline-block;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.25s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .btn-primary {
+      background: var(--red-primary);
+      color: white;
+      box-shadow: 0 8px 18px rgba(196,30,58,0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--red-dark);
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--red-primary);
+      color: var(--red-primary);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--red-primary);
+      color: white;
+    }
+
+    /* Contact Section */
+    .contact-wrapper {
+      padding: 60px 0;
+    }
+
+    .contact-flex {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info-card, .contact-form-card {
+      flex: 1;
+      background: #fef8f8;
+      padding: 2.5rem;
+      border-radius: 32px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+      border: 1px solid #ffd9d9;
+    }
+
+    .contact-icon {
+      color: var(--red-primary);
+      font-size: 1.8rem;
+      margin-top: 20px;
+    }
+
+    .contact-form-card input, select, textarea {
+      width: 100%;
+      padding: 12px 18px;
+      margin: 12px 0;
+      border-radius: 60px;
+      border: 1px solid #e0c0c0;
+      font-family: inherit;
+      background: white;
+    }
+
+    .submit-btn {
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .form-feedback {
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .social-links-contact a {
+      color: var(--red-primary);
+      font-size: 1.6rem;
+      margin-right: 18px;
+      transition: 0.2s;
+    }
+
+    /* New Sections (8+ additional sections) */
+    .section-title {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-title h2 {
+      font-size: 2.6rem;
+      font-weight: 700;
+    }
+
+    .red-text {
+      color: var(--red-primary);
+    }
+
+    .icon-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      margin: 50px 0;
+    }
+
+    .icon-card {
+      background: white;
+      padding: 40px 28px;
+      border-radius: 32px;
+      text-align: center;
+      transition: 0.25s;
+      border: 1px solid #ffe0e5;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    }
+
+    .icon-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--red-primary);
+    }
+
+    .icon-card i {
+      font-size: 3rem;
+      color: var(--red-primary);
+      margin-bottom: 20px;
+    }
+
+    /* Split Section with BG Image */
+    .split-section {
+      background: var(--gray-bg);
+      border-radius: 48px;
+      margin: 60px 0;
+      overflow: hidden;
+    }
+
+    .split-flex {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .split-text {
+      flex: 1;
+      padding: 60px 48px;
+    }
+
+    .split-text h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .split-image {
+      flex: 1;
+      min-height: 380px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Stats Row */
+    .stats-row-custom {
+      background: var(--red-primary);
+      color: white;
+      border-radius: 60px;
+      margin: 60px 0;
+      padding: 60px 40px;
+    }
+
+    .stats-grid-custom {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 800;
+    }
+
+    /* Program / Campus Cards */
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+      margin: 50px 0;
+    }
+
+    .program-card {
+      border-radius: 32px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+      transition: 0.2s;
+    }
+
+    .program-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .program-info {
+      padding: 24px;
+    }
+
+    .badge-red {
+      background: var(--red-light);
+      color: var(--red-primary);
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    /* Testimonial Block */
+    .testimonial-block {
+      background: linear-gradient(145deg, #fff5f7, #ffffff);
+      border-radius: 48px;
+      padding: 60px 40px;
+      text-align: center;
+      margin: 60px 0;
+    }
+
+    .testimonial-block p {
+      font-size: 1.6rem;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+
+    /* CTA Banner */
+    .cta-banner-custom {
+      background: var(--red-primary);
+      color: white;
+      padding: 50px 0;
+      border-radius: 48px;
+      margin: 60px 0;
+      text-align: center;
+    }
+
+    /* Map mockup */
+    .map-mockup {
+      text-align: center;
+      background: #faf0f0;
+      padding: 3rem;
+      border-radius: 48px;
+      margin: 40px 0;
+    }
+
+    .red-icon {
+      color: var(--red-primary);
+      margin-right: 8px;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f0f1a;
+      color: #ddd;
+      padding: 60px 0 30px;
+      margin-top: 60px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col a {
+      color: #ddd;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid #2a2a2a;
+      padding-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .main-nav ul {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 2rem;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        z-index: 99;
+      }
+      .main-nav ul.show {
+        display: flex;
+      }
+      .mobile-menu-toggle {
+        display: block;
+      }
+      .stats-grid-custom {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+      .page-header h1 {
+        font-size: 2.3rem;
+      }
+      .split-text {
+        padding: 40px 28px;
+      }
+      .contact-flex {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo"><i class="fas fa-code-branch"></i> <span>Skill<span class="logo-red">Forge</span></span></div>
+      <nav class="main-nav">
+        <ul id="navMenu">
+          <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+          <li><a href="#" class="nav-link" data-page="demo">Careers</a></li>
+          <li><a href="#" class="nav-link" data-page="future">Future</a></li>
+          <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-toggle" id="mobileToggle"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <main id="app-root">
+    <!-- ==================== HOME PAGE (All 8+ Sections + Contact integrated) ==================== -->
+    <div id="home-page">
+      <!-- Hero Section with BG Image -->
+      <section class="page-header" style="background: linear-gradient(135deg, rgba(198,40,40,0.88), rgba(183,28,28,0.92)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&h=600&fit=crop'); background-size: cover; background-position: center;">
+        <div class="container">
+          <h1>Let’s build <span class="white-highlight">your future</span></h1>
+          <p style="font-size: 1.3rem;">Reach out for demos, partnerships, or just a friendly chat about upskilling. The red & white revolution starts here.</p>
+        </div>
+      </section>
+
+      <!-- Section 1: Contact Form + Info (original contact section integrated) -->
+      <section class="contact-wrapper">
+        <div class="container contact-flex">
+          <div class="contact-info-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Visit us</h3>
+            <p>SkillForge HQ, Red district, Innovation hub 101, NY 10001</p>
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <h3>Call / WhatsApp</h3>
+            <p>+1 (800) 234-SKILL</p>
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p>hello@skillforge.red</p>
+            <div class="social-links-contact">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="contact-form-card">
+            <h3><i class="fas fa-pen-alt"></i> Send a message</h3>
+            <form id="contactForm">
+              <input type="text" id="name" placeholder="Full name" required>
+              <input type="email" id="email" placeholder="Email address" required>
+              <select id="interest">
+                <option value="career">Career track inquiry</option>
+                <option value="demo">Request a demo</option>
+                <option value="partnership">Partnership</option>
+              </select>
+              <textarea id="message" rows="4" placeholder="Tell us about your goals..."></textarea>
+              <button type="submit" class="btn btn-primary submit-btn">Send message <i class="fas fa-paper-plane"></i></button>
+              <div id="formFeedback" class="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Why SkillForge (Icon Grid) -->
+      <div class="container">
+        <div class="section-title">
+          <h2>Why <span class="red-text">SkillForge</span> stands out</h2>
+          <p>Redefining skill education with passion & precision</p>
+        </div>
+        <div class="icon-feature-grid">
+          <div class="icon-card"><i class="fas fa-chalkboard-user"></i><h3>Live Mentorship</h3><p>1:1 guidance from industry experts, weekly group sessions.</p></div>
+          <div class="icon-card"><i class="fas fa-project-diagram"></i><h3>Real Projects</h3><p>Build a portfolio that impresses top recruiters.</p></div>
+          <div class="icon-card"><i class="fas fa-clock"></i><h3>Flexible Learning</h3><p>Self-paced with deadlines — designed for working professionals.</p></div>
+        </div>
+      </div>
+
+      <!-- Section 3: Split with Background Image (Immersive Campus) -->
+      <div class="container">
+        <div class="split-section">
+          <div class="split-flex">
+            <div class="split-text">
+              <h3>Immersive <span class="red-text">Digital Campus</span></h3>
+              <p>Step into our interactive VR labs, collaborate with global peers, and attend live workshops from anywhere. Our hybrid model combines asynchronous deep dives with real-time hackathons.</p>
+              <a href="#" class="btn btn-primary" style="margin-top: 20px;">Explore Campus →</a>
+            </div>
+            <div class="split-image" style="background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=700&h=500&fit=crop');"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Stats Red Banner -->
+      <div class="container">
+        <div class="stats-row-custom">
+          <div class="stats-grid-custom">
+            <div><div class="stat-number">94%</div><p>Job placement rate</p></div>
+            <div><div class="stat-number">200+</div><p>Hiring partners</p></div>
+            <div><div class="stat-number">18k+</div><p>Active learners</p></div>
+            <div><div class="stat-number">4.9</div><p>⭐ mentor rating</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Featured Programs (Career Tracks with images) -->
+      <div class="container">
+        <div class="section-title">
+          <h2>High‑impact <span class="red-text">Programs</span></h2>
+          <p>Launch your future with in-demand skills</p>
+        </div>
+        <div class="programs-grid">
+          <div class="program-card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&h=280&fit=crop" alt="fullstack"><div class="program-info"><span class="badge-red">🔥 Full Stack</span><h3 style="margin: 12px 0;">MERN & Cloud</h3><p>Become job-ready in 6 months with real projects and group capstone.</p></div></div>
+          <div class="program-card"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=280&fit=crop" alt="AI"><div class="program-info"><span class="badge-red">🤖 AI Engineering</span><h3 style="margin: 12px 0;">Generative AI</h3><p>Master LLMs, LangChain, and MLOps. Industry mentorship included.</p></div></div>
+          <div class="program-card"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&h=280&fit=crop" alt="cyber"><div class="program-info"><span class="badge-red">🛡️ Cybersecurity</span><h3 style="margin: 12px 0;">Zero Trust Security</h3><p>Hands-on labs, ethical hacking, and compliance training.</p></div></div>
+        </div>
+      </div>
+
+      <!-- Section 6: Testimonial with Serif Font -->
+      <div class="container">
+        <div class="testimonial-block">
+          <i class="fas fa-quote-left" style="font-size: 3rem; color: var(--red-primary); opacity: 0.6;"></i>
+          <p>“SkillForge transformed my career. Within 4 months I went from a non-tech background to a full-time role as a frontend developer. The mentors are world-class.”</p>
+          <h4 style="margin-top: 24px; color: var(--red-primary);">— James O., Software Engineer at FinTechX</h4>
+        </div>
+      </div>
+
+      <!-- Section 7: Corporate Partners & Hiring (Split with image) -->
+      <div class="container">
+        <div class="split-section">
+          <div class="split-flex" style="flex-direction: row-reverse;">
+            <div class="split-text">
+              <h3>Hired by <span class="red-text">Industry Leaders</span></h3>
+              <p>Our exclusive talent network connects you to Google, Microsoft, Stripe and 200+ high-growth startups. 94% of graduates receive offers within 90 days.</p>
+              <ul style="margin-top: 20px; list-style: none;">
+                <li><i class="fas fa-check-circle red-text"></i> Weekly mock interviews</li>
+                <li><i class="fas fa-check-circle red-text"></i> Resume & LinkedIn reviews</li>
+                <li><i class="fas fa-check-circle red-text"></i> Lifetime career coaching</li>
+              </ul>
+            </div>
+            <div class="split-image" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=700&h=500&fit=crop');"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 8: Upcoming Events / Community Hub -->
+      <div class="container">
+        <div class="icon-feature-grid">
+          <div class="icon-card"><i class="fas fa-calendar-week"></i><h3>Weekly Hackathons</h3><p>$10k in prizes + direct hiring opportunities from sponsors.</p></div>
+          <div class="icon-card"><i class="fas fa-users-viewfinder"></i><h3>Global Peer Squads</h3><p>Collaborate on open-source projects and earn verified badges.</p></div>
+          <div class="icon-card"><i class="fas fa-microphone-lines"></i><h3>Visionary Fireside Chats</h3><p>Monthly sessions with CTOs and edtech pioneers.</p></div>
+        </div>
+      </div>
+
+      <!-- Section 9: The Red & White Pledge (CTA Banner) -->
+      <div class="container">
+        <div class="cta-banner-custom">
+          <h2 style="font-size: 2rem; margin-bottom: 20px;">The <span style="border-bottom: 3px solid white;">Red & White Pledge</span></h2>
+          <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px;">Full access to all labs, zero hidden fees, and a job guarantee or your tuition back. We don't just teach — we transform careers.</p>
+          <a href="#" class="btn btn-outline" style="background: white; color: var(--red-primary); border: none;">Learn More →</a>
+        </div>
+      </div>
+
+      <!-- Section 10: Location / Map Mockup -->
+      <div class="container">
+        <div class="map-mockup">
+          <p><i class="fas fa-location-dot red-icon"></i> Find us at the intersection of ambition & opportunity — SkillForge HQ, Innovation Hub 101, NY</p>
+          <iframe width="100%" height="200" style="border:0; border-radius: 24px; margin-top: 20px;" loading="lazy" src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEMO / CAREERS dummy content for navigation (quick placeholder) -->
+    <div id="demo-page" style="display: none; padding: 80px 0; text-align: center;">
+      <div class="container"><h1>Careers @ SkillForge</h1><p>Explore our full-stack, AI, and cybersecurity programs. Join the waitlist.</p><a href="#" class="btn btn-primary" data-page-link="contact">Contact Admissions →</a></div>
+    </div>
+    <div id="future-page" style="display: none; padding: 80px 0; text-align: center;">
+      <div class="container"><h1>Future of Skill Education</h1><p>AI mentors, blockchain credentials and global metaverse campus coming 2026.</p></div>
+    </div>
+    <div id="contact-page" style="display: none;">
+      <!-- same as contact section in home, but directly visible -->
+      <section class="contact-wrapper"><div class="container contact-flex">Same contact form available on home.</div></section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col"><div class="logo"><i class="fas fa-code-branch"></i> SkillForge</div><p>Redefining skill education with passion & precision. #RedWhiteLegacy</p></div>
+      <div class="footer-col"><h4>Navigate</h4><ul><li><a href="#" data-page-link="home">Home</a></li><li><a href="#" data-page-link="demo">Careers</a></li><li><a href="#" data-page-link="future">Future</a></li><li><a href="#" data-page-link="contact">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Connect</h4><ul><li><a href="#">Newsletter</a></li><li><a href="#">Alumni</a></li><li><a href="#">Support</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 SkillForge — Red & white legacy. Shaping tomorrow's workforce.</p></div>
+  </footer>
+
+  <script>
+    // Simple SPA-like navigation toggling (keeping home visible as main)
+    const homeDiv = document.getElementById('home-page');
+    const demoDiv = document.getElementById('demo-page');
+    const futureDiv = document.getElementById('future-page');
+    const contactDiv = document.getElementById('contact-page');
+    
+    function showPage(pageId) {
+      homeDiv.style.display = 'none';
+      demoDiv.style.display = 'none';
+      futureDiv.style.display = 'none';
+      contactDiv.style.display = 'none';
+      if (pageId === 'home') homeDiv.style.display = 'block';
+      if (pageId === 'demo') demoDiv.style.display = 'block';
+      if (pageId === 'future') futureDiv.style.display = 'block';
+      if (pageId === 'contact') contactDiv.style.display = 'block';
+      
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        const pg = link.getAttribute('data-page');
+        if (pg === pageId) link.classList.add('active');
+      });
+    }
+    
+    // attach navigation listeners
+    document.querySelectorAll('.nav-link, [data-page-link]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        let page = el.getAttribute('data-page');
+        if (!page && el.classList.contains('nav-link')) page = el.getAttribute('data-page');
+        if (page === 'home') showPage('home');
+        else if (page === 'demo') showPage('demo');
+        else if (page === 'future') showPage('future');
+        else if (page === 'contact') showPage('contact');
+        if (page) window.history.pushState({page}, '', `#${page}`);
+      });
+    });
+    
+    // mobile toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileToggle && navMenu) {
+      mobileToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('show');
+      });
+    }
+    
+    // Contact form submission (on home page)
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const feedbackDiv = document.getElementById('formFeedback');
+        feedbackDiv.innerHTML = '<span style="color:#c41e3a;"><i class="fas fa-check-circle"></i> ✓ Message received! Our team will reply within 24h.</span>';
+        contactForm.reset();
+        setTimeout(() => feedbackDiv.innerHTML = '', 4000);
+      });
+    }
+    
+    // default show home
+    showPage('home');
+    if (window.location.hash === '#demo') showPage('demo');
+    else if (window.location.hash === '#future') showPage('future');
+    else if (window.location.hash === '#contact') showPage('contact');
+    
+    // image fallback
+    const imgs = document.querySelectorAll('img');
+    imgs.forEach(img => {
+      img.addEventListener('error', function() {
+        if (!this.dataset.fallback) {
+          this.src = 'https://placehold.co/800x500/ffe0e0/c41e3a?text=SkillForge';
+          this.dataset.fallback = 'true';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
